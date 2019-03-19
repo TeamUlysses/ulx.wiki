@@ -4,4 +4,4 @@ Simply go into your serverconsole and type **ulx adduser NAME superadmin**
 
 # How do I bind the menu to a key?
 
-Simply go into your console and write **bind "(KEY)" "xgui"**
+Simply go into your client console and write **bind "(KEY)" "xgui"**
