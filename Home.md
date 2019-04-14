@@ -1,3 +1,2 @@
-### ULX Wiki Page
-###Currently being worked on
-# Check out the commands!
+#ULX Wiki Page
+Welcome to the ULX wiki!
